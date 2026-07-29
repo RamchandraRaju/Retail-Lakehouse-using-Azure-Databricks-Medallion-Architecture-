@@ -317,44 +317,6 @@ The project includes business analytical queries such as:
 - Executive Dashboard
 
 ---
-
-# 📊 Advanced SQL Window Functions
-
-The project demonstrates advanced SQL concepts including:
-
-- ROW_NUMBER()
-- RANK()
-- DENSE_RANK()
-- LAG()
-- LEAD()
-- FIRST_VALUE()
-- LAST_VALUE()
-- NTILE()
-- Running Totals
-- Moving Average
-
----
-
-# 📋 Sample Business Questions Solved
-
-✔ Which states generate the highest revenue?
-
-✔ Which customers contribute the most sales?
-
-✔ Which product categories perform best?
-
-✔ What percentage of orders are delayed?
-
-✔ What is the monthly sales trend?
-
-✔ Which customers place high-value orders?
-
-✔ What is the average shipping cost percentage?
-
-✔ Which products have the highest sales?
-
----
-
 # ✅ Data Quality Checks
 
 Implemented validations include:
@@ -367,22 +329,6 @@ Implemented validations include:
 - Monetary Standardization
 - Data Profiling
 - SQL Validation
-
----
-
-# 📸 Project Screenshots
-
-Add screenshots for:
-
-- Workspace Structure
-- Unity Catalog
-- Volumes
-- Bronze Tables
-- Silver Tables
-- Gold Tables
-- SQL Warehouse
-- Query Results
-- Window Function Outputs
 
 ---
 
@@ -493,7 +439,7 @@ Potential improvements include:
 
 # 👨‍💻 Author
 
-**Ram**
+** V S Ramachandra Raju N **
 
 Data Engineer
 
